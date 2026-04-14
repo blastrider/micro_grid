@@ -28,7 +28,7 @@ tracing-subscriber = { version = "0.3", optional = true }
 
 chrono = { version = "0.4", features = ["serde"] }
 rust_decimal = { version = "1.30", features = ["serde"] }
-rand = { version = "0.8", features = ["std"] }
+rand = { version = "0.9", features = ["std"] }
 
 # CLI-related crates made optional and referenced by feature "cli"
 anyhow = { version = "1.0", optional = true }
